@@ -90,6 +90,7 @@ p { margin: 0; }
 .section { padding: 96px 0; }
 .section.alt { background: var(--bg-alt); }
 .section h2 { font-size: clamp(32px, 4.4vw, 48px); line-height: 1.08; letter-spacing: -.03em; font-weight: 700; margin-bottom: 12px; }
+#research h2 { margin-bottom: 36px; }
 .sub { color: var(--muted); font-size: 19px; margin-bottom: 44px; }
 .h2-gap { margin-top: 72px; }
 .lede { font-size: clamp(19px, 2vw, 22px); line-height: 1.5; letter-spacing: -.016em; margin-bottom: 18px; }

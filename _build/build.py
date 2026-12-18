@@ -9,7 +9,7 @@ def authors(s):
 
 # ---------------------------------------------------------------- news
 NEWS = [
-    ("Nov 2026", '<a href="https://arxiv.org/abs/2611.17126">STeP-C</a>, real-time neural compression for distributed fiber-optic sensing, is accepted to <b>WACV 2027</b> (Applications Track). Preprint on arXiv.'),
+    ("Nov 2026", '<a href="https://arxiv.org/abs/2611.17126">STeP-C</a>, real-time neural compression for distributed fiber-optic sensing, is accepted to <b>WACV 2027</b>.'),
     ("Oct 2026", 'Fiber route reconstruction with co-registered DAS/DTSS is out in <i>Journal of Physics: Conference Series</i>.'),
     ("May 2026", '<b>Mix-CLAP</b>, noise-aware audio-language models, presented at <b>ICASSP 2026</b>.'),
     ("Feb 2026", 'Manhole localization and diagnostics with DAS/DTS published in <b>Journal of Lightwave Technology</b>.'),
@@ -248,7 +248,7 @@ def themes_html():
     return "".join(f'''
       <div class="card reveal">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{ICONS[k]}</svg>
-        <h3>{h}</h3><p>{d}</p><span class="card-foot">{f}</span>
+        <h3>{h}</h3><p>{d}</p>
       </div>''' for k, h, d, f in THEMES)
 
 def timeline(items, edu=False):
