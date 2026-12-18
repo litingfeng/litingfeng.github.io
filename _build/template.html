@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tingfeng Li · NEC Laboratories America</title>
+<meta name="description" content="Tingfeng Li is a Researcher at NEC Laboratories America working on machine learning for distributed fiber-optic sensing, neural compression and embodied AI.">
+<meta property="og:title" content="Tingfeng Li">
+<meta property="og:description" content="Machine learning for fiber-optic sensing and embodied AI. Researcher at NEC Laboratories America.">
+<meta property="og:image" content="https://litingfeng.github.io/images/me_web.jpg">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="images/me_web.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Tingfeng Li</a>
+    <div class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#patents">Patents</a>
+      <a href="#experience">Experience</a>
+      <a href="cv_tingfeng.pdf">CV</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="portrait" src="images/me_web.jpg" alt="Portrait of Tingfeng Li" width="168" height="168">
+  <p class="eyebrow">Researcher · NEC Laboratories America</p>
+  <h1>Tingfeng Li</h1>
+  <p class="tagline">Machine learning that turns optical fiber into a sensor, and robots that help build it.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="mailto:tli@nec-labs.com">Email</a>
+    <a class="btn" href="cv_tingfeng.pdf">CV</a>
+    <a class="btn" href="{{SCHOLAR}}" target="_blank" rel="noopener">Google Scholar</a>
+    <a class="btn" href="https://github.com/litingfeng/" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/tingfeng-li-30098ab8/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<main>
+
+<section class="section" id="about">
+  <div class="wrap narrow">
+    <p class="lede">
+      I am a Researcher in the Optical Sensing &amp; Solutions group at
+      <a href="https://www.nec-labs.com/">NEC Laboratories America</a> in Princeton, NJ (she/her).
+      I build machine learning for distributed fiber-optic sensing on live telecom networks:
+      real-time neural compression, event classification, anomaly detection and infrastructure diagnostics.
+      I also work on embodied AI with legged robots for field sensing.
+    </p>
+    <p class="lede muted">
+      I received my Ph.D. in Computer Science from <a href="https://www.cs.rutgers.edu/">Rutgers University</a>,
+      advised by Distinguished Professor <a href="https://people.cs.rutgers.edu/~dnm/">Dimitris N. Metaxas</a>,
+      and my M.E. from <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>
+      with Professor <a href="https://imr.sjtu.edu.cn/en/po_adj/571.html">Xu Zhao</a>.
+    </p>
+    <div class="stats">
+      <div><span class="num">{{NPUBS}}</span><span class="lbl">Publications</span></div>
+      <div><span class="num">{{NPAT}}</span><span class="lbl">Patents &amp; applications</span></div>
+      <div><span class="num venues">ICLR · ICCV · WACV<br>OFC · ECOC · JLT</span><span class="lbl">Venues</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="news">
+  <div class="wrap narrow">
+    <h2>News</h2>
+    <ul class="news">{{NEWS}}</ul>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="sub">Four threads, one goal: make sensing data useful at network scale.</p>
+    <div class="cards">{{THEMES}}</div>
+  </div>
+</section>
+
+<section class="section alt" id="publications">
+  <div class="wrap">
+    <h2>Selected publications</h2>
+    <p class="sub">Full list on <a href="{{SCHOLAR}}" target="_blank" rel="noopener">Google Scholar</a>. <strong class="me-mark">Bold</strong> marks me.</p>
+    <div class="papers">{{SELECTED}}</div>
+
+    <div class="all-head">
+      <h2 class="h2-small">All publications</h2>
+      <div class="seg" role="tablist" aria-label="Filter publications">
+        <button class="on" data-f="all">All</button>
+        <button data-f="Conference">Conference</button>
+        <button data-f="Journal">Journal</button>
+        <button data-f="Preprint">Preprint</button>
+      </div>
+    </div>
+    <div class="all-pubs">{{ALL}}</div>
+  </div>
+</section>
+
+<section class="section" id="patents">
+  <div class="wrap narrow">
+    <h2>Patents</h2>
+    <p class="sub">U.S. patents and applications with NEC Laboratories America.</p>
+    <ul class="patents">{{PATENTS}}</ul>
+  </div>
+</section>
+
+<section class="section alt" id="experience">
+  <div class="wrap narrow">
+    <h2>Experience</h2>
+    <ul class="timeline">{{EXPERIENCE}}</ul>
+    <h2 class="h2-gap">Education</h2>
+    <ul class="timeline">{{EDUCATION}}</ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 Tingfeng Li · Princeton, NJ · <a href="mailto:tli@nec-labs.com">tli@nec-labs.com</a></p>
+    <p class="muted">Last updated December 2026.</p>
+  </div>
+</footer>
+
+<script>
+// Publication filter
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('.pub-list li').forEach(li => li.hidden = !(f === 'all' || li.dataset.kind === f));
+  document.querySelectorAll('.year-group').forEach(g => g.hidden = !g.querySelector('li:not([hidden])'));
+}));
+// Gentle reveal on scroll
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('js-reveal');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
