@@ -26,7 +26,7 @@ THEMES = [
      "I turn deployed telecom fiber into a city-wide sensor. My work covers event classification, anomaly detection, road and manhole diagnostics, and fiber route mapping, all tested on live carrier networks.",
      "OFC · ECOC · OECC · JLT"),
     ("robot", "Embodied AI for sensing",
-     "I use a quadruped robot with LiDAR and cameras to map outdoor sites and to help build and read sensing infrastructure in the field.",
+     "I build legged robots that sense and understand the physical world. The goal is a robot that fuses multi-modal sensing into a living digital twin of a site, then uses the twin to plan, test in simulation and deploy sensing infrastructure in the field.",
      "Ongoing"),
 ]
 
