@@ -48,7 +48,6 @@ p { margin: 0; }
 .muted { color: var(--muted); }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .narrow { max-width: 1080px; }
-.narrow > .lede, .narrow > .stats, .narrow > .news { max-width: 820px; }
 [hidden] { display: none !important; }
 
 /* ---------- nav ---------- */
