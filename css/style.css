@@ -107,7 +107,7 @@ p { margin: 0; }
 .news p { font-size: 17px; }
 
 /* ---------- research cards ---------- */
-.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card {
   background: var(--bg-alt); border-radius: var(--radius); padding: 34px 34px 30px;
   display: flex; flex-direction: column;

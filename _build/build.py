@@ -28,9 +28,6 @@ THEMES = [
     ("robot", "Embodied AI for sensing",
      "I use a quadruped robot with LiDAR and cameras to map outdoor sites and to help build and read sensing infrastructure in the field.",
      "Ongoing"),
-    ("spark", "Learning with limited data",
-     "My Ph.D. work studied how models learn from few labels: few-shot and zero-shot learning, transferable rewards for localization, and adaptive data augmentation.",
-     "ICLR · ICCV · ACCV"),
 ]
 
 ICONS = {
